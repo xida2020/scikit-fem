@@ -42,6 +42,8 @@ from skfem.element import (
     ElementTriMorley,
     ElementTriArgyris,
     ElementTriDG,
+    ElementTriHZ3,
+    ElementTriHZ4,
     ElementTetDG,
     ElementQuadDG,
     ElementQuadP,
@@ -86,6 +88,8 @@ class TestNodality(TestCase):
         ElementTetCCR(),
         ElementTriCR(),
         ElementTriCCR(),
+        ElementTriHZ3(),
+        ElementTriHZ4(),
         ElementWedge1(),
     ]
 
@@ -245,6 +249,8 @@ class TestDerivatives(TestCase):
         ElementTriCCR(),
         ElementTetCR(),
         ElementTetCCR(),
+        ElementTriHZ3(),
+        ElementTriHZ4(),
         ElementWedge1(),
     ]
 
@@ -307,6 +313,8 @@ class TestPartitionofUnity(TestCase):
         ElementTriCR(),
         ElementTriP1B(),
         ElementTriP2B(),
+        ElementTriHZ3(),
+        ElementTriHZ4(),
         ElementWedge1(),
     ]
 
